@@ -1,0 +1,251 @@
+
+:root { --brand:#5e60ce; }
+.navbar-brand{color:var(--brand)!important}
+.card{border-radius:1rem}
+.btn{border-radius:999px}
+
+/* Overall navbar styling */
+.navbar {
+  background: linear-gradient(120deg, #f8f9fa 0%, #e3f2fd 100%);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 0 0 20px 20px;
+  padding: 0.7rem 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Brand style with soft neon effect */
+.navbar-brand {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 1.6rem;
+  background: linear-gradient(45deg, #1b1919, #ff9671, #ffc75f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.navbar-brand::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -5px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(45deg, #ff6f91, #ff9671, #ffc75f);
+  border-radius: 5px;
+  transform: scaleX(0);
+  transition: transform 0.3s ease-in-out;
+}
+.navbar-brand:hover::after { transform: scaleX(1); }
+
+/* Nav links with hover animation */
+.nav-link {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #444 !important;
+  position: relative;
+  transition: color 0.3s ease-in-out;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -4px;
+  width: 0%; height: 2px;
+  background: #007bff;
+  transition: width 0.3s ease-in-out;
+}
+.nav-link:hover {
+  color: #007bff !important;
+}
+.nav-link:hover::after { width: 100%; }
+
+/* Buttons with glowing hover effect */
+.btn-primary, .btn-outline-primary, .btn-danger {
+  border-radius: 50px;
+  padding: 0.45rem 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  border: none;
+}
+.btn-primary:hover {
+  box-shadow: 0 0 12px rgba(79, 172, 254, 0.7);
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+  border: 2px solid #4facfe;
+  color: #4facfe;
+}
+.btn-outline-primary:hover {
+  background: #4facfe;
+  color: #fff;
+  box-shadow: 0 0 12px rgba(79, 172, 254, 0.6);
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: linear-gradient(45deg, #ff0844, #ffb199);
+  border: none;
+}
+.btn-danger:hover {
+  box-shadow: 0 0 12px rgba(255, 8, 68, 0.7);
+  transform: translateY(-2px);
+}
+
+/* Greeting text */
+.nav-item.me-3 strong {
+  color: #007bff;
+  font-weight: 700;
+}
+
+
+
+
+
+
+/* Beautiful footer */
+.custom-footer {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  backdrop-filter: blur(8px);
+  color: #000000;
+  border-radius: 30px 30px 0 0;
+  margin-top: 3rem;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Footer headings */
+.custom-footer h6 {
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+/* Footer links */
+.footer-link {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out, transform 0.3s;
+}
+.footer-link:hover {
+  color: #ff0000;
+  transform: scale(1.2);
+}
+
+/* Social icons */
+.social-icon {
+  font-size: 1.4rem;
+  color: #050000;
+  transition: transform 0.3s ease-in-out, color 0.3s;
+}
+.social-icon:hover {
+  color: #ff0404;
+  transform: scale(1.2);
+}
+
+/* Divider */
+.footer-divider {
+  border-top: 2px solid rgba(255,255,255,0.4);
+  width: 80%;
+  margin: auto;
+}
+
+
+/* Full-page background */
+.login-page {
+  min-height: calc(100vh - 120px); /* adjust if header/footer exists */
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 2rem;
+}
+
+/* Glassmorphic card */
+.login-card {
+  max-width: 400px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Input styles */
+.login-card .form-control {
+  background: rgba(255,255,255,0.9);
+  border: none;
+  height: 45px;
+  padding-left: 15px;
+  transition: box-shadow 0.3s ease-in-out;
+}
+.login-card .form-control:focus {
+  box-shadow: 0 0 10px rgba(0,242,254,0.6);
+  outline: none;
+}
+
+/* Login button with glow */
+.btn-login {
+  background: linear-gradient(45deg, #43e97b, #38f9d7);
+  border: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease-in-out;
+}
+.btn-login:hover {
+  box-shadow: 0 0 15px rgba(67,233,123,0.7);
+  transform: translateY(-2px);
+}
+
+/* Create account link */
+
+
+
+/* Full-page gradient background */
+.register-page {
+  min-height: calc(100vh - 120px); /* adjust if header/footer exists */
+  background: linear-gradient(135deg, #ff6f91 0%, #ff9671 50%, #ffc75f 100%);
+  padding: 2rem;
+}
+
+/* Glassmorphic card */
+.register-card {
+  max-width: 400px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Inputs with glow */
+.register-card .form-control {
+  background: rgba(255,255,255,0.9);
+  border: none;
+  height: 45px;
+  padding-left: 15px;
+  transition: box-shadow 0.3s ease-in-out;
+}
+.register-card .form-control:focus {
+  box-shadow: 0 0 10px rgba(255, 103, 146, 0.6);
+  outline: none;
+}
+
+/* Sign Up button with gradient glow */
+.btn-register {
+  background: linear-gradient(45deg, #ff6f91, #ff9671);
+  border: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease-in-out;
+}
+.btn-register:hover {
+  box-shadow: 0 0 15px rgba(255, 103, 146,0.7);
+  transform: translateY(-2px);
+}
+
+
+
